@@ -1,0 +1,15 @@
+# סביבה וירטואלית וסודות
+.venv/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# הגדרות מקומיות עם נתיבים אישיים (ראו .mcp.json.example)
+.mcp.json
+.claude/
+
+# נתוני מחקר אישיים (שמות ותאריכים של אנשים אמיתיים) - לא לפרסם
+name_match_testset.json

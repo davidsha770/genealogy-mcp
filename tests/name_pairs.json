@@ -1,0 +1,12 @@
+{
+  "_readme": "same_person=true: שני השמות הם כתיבים שונים של אותו שם (או אותו אדם). same_person=false: שמות דומים של אנשים/משפחות שונים. source: 'seed' = דוגמה שהוכנה כמבנה ולא אומתה; 'user' = מהמחקר האמיתי, אומת.",
+  "pairs": [
+    {"name_a": "Mahdawi", "name_b": "Mahdavi", "same_person": true, "source": "seed", "note": "w/v, וריאציה נפוצה בתעתיק משם מהמגרב/איראן"},
+    {"name_a": "Mahdawi", "name_b": "Mehdawi", "same_person": true, "source": "seed", "note": "a/e בהברה ראשונה"},
+    {"name_a": "Mahdawi", "name_b": "Mahdaoui", "same_person": true, "source": "seed", "note": "תעתיק צרפתי (אלג'יריה/מרוקו) של אותו שם"},
+    {"name_a": "Mahdawi", "name_b": "מהדאווי", "same_person": true, "source": "seed", "note": "עברית ↔ לטינית"},
+    {"name_a": "Mahdawi", "name_b": "מהדוי", "same_person": true, "source": "seed", "note": "כתיב חסר/מקוצר בעברית"},
+    {"name_a": "Mahdawi", "name_b": "Mahdani", "same_person": false, "source": "seed", "note": "שם דומה, סיומת שונה (לא אומת)"},
+    {"name_a": "Mahdawi", "name_b": "Mahlawi", "same_person": false, "source": "seed", "note": "d/l, שם דומה אך שונה (לא אומת)"}
+  ]
+}
